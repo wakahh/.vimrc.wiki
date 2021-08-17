@@ -1,3 +1,2 @@
-# new page
-
-## section 1
+---
+footer
